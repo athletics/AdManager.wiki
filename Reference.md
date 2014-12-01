@@ -12,16 +12,14 @@ A config object is required to initialize the Ad Manager.
 | Property Name        | Type    |
 | -------------------- | ------- |
 | `account`            | integer |
+| `client_type`        | string  |
 | `inventory`          | array   |
-| `type`*              | string  |
-
-__* Optional__
 
 Example:
 ```javascript
 var config = {
     account: 2322946,
-    type: 'desktop',
+    client_type: 'desktop',
     inventory: [
         {
             slot: 'Unit_Name_in_DFP',
@@ -40,6 +38,18 @@ window.AdManager(config);
 ```
 ---
 
+#### client_type
+
+**Type:** String
+
+**Default:** `none; must be specified`
+
+**Description:** This declares the client type (desktop, tablet, mobile). The value should be set by an external client-detection script and will be used to compare against each inventory item to see whether the item should be displayed or not for that client.
+
+For example, if a desktop device is detected, this value should be set to `client_type: 'desktop'` and items in the inventory array that match (`type: 'desktop'`) will be displayed.
+
+---
+
 #### account
 
 **Type:** Integer
@@ -47,7 +57,6 @@ window.AdManager(config);
 **Default:** `none; must be specified`
 
 **Description:** Your network code. You can find your network code in the "Admin" tab of DFP.
-
 ---
 
 #### inventory
