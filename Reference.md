@@ -1,13 +1,13 @@
 ## Contents
-* [Config](#config)
-* [Inventory](#inventory)
+* [Config Object](#config-object)
+* [Inventory Object](#inventory-object)
 * [Events](#events)
 
 ---
 
-### Config
+### Config Object
 
-Config is a required initialization object that needs to be passed to `AdManager.init()`.
+A config object is a required to initialize the Ad Manager.
 
 | Property Name        | Type    |
 | -------------------- | ------- |
@@ -18,6 +18,27 @@ Config is a required initialization object that needs to be passed to `AdManager
 
 __* Optional__
 
+Example:
+```javascript
+var config = {
+    account: 2322946,
+    type: 'desktop',
+    inventory: [
+        {
+            slot: 'Unit_Name_in_DFP',
+            id: 'data_attribute_id',
+            iteration: 0,
+            sizes: [
+                [728, 90],
+                [970, 250],
+                [1000, 220] 
+            ],
+            type: 'desktop'
+        }
+    ]
+};
+window.AdManager(config);
+```
 ---
 
 #### account
@@ -38,7 +59,7 @@ __* Optional__
 
 **Description:** An array of one or more objects that define different ad types. See the Inventory section below.
 
-Ex.,
+Example:
 ```javascript
 {
    slot: 'Unit_Name_in_DFP',
@@ -68,7 +89,7 @@ Possible values:
 
 ***
 
-### Inventory
+### Inventory Object
 
 The inventory array is a collection of objects that represent different ad positions.
 
@@ -84,6 +105,35 @@ The inventory array is a collection of objects that represent different ad posit
 
 __* Optional__
 
+Example:
+```javascript
+var config = {
+    account: 1234567,
+    type: 'desktop',
+    inventory: [
+        {
+            slot: 'div-gpt-ad-123456789-1',
+            id: 'leaderboard_ad',
+            sizes: [
+                [728, 90],
+                [970, 250],
+                [1000, 220] 
+            ],
+            type: 'desktop'
+        },
+        {
+            slot: 'div-gpt-ad-123456789-2',
+            id: 'footer_ad',
+            sizes: [
+                [728, 90],
+                [970, 250],
+                [1000, 220] 
+            ],
+            type: 'desktop'
+        }
+    ]
+};
+```
 ---
 
 #### insertion_enabled
@@ -104,10 +154,27 @@ __* Optional__
 
 **Description:** This is needed only for dynamic insertion. The string is a jQuery selector that specifies an nth-child insertion point for the new ad.
 
-Ex.,
-
+Example:
 ```javascript
-insertion_selector: '.sidebar p'
+var config = {
+    account: 2322946,
+    type: 'desktop',
+    inventory: [
+        {
+            slot: 'div-gpt-ad-123456789-1',
+            id: 'main_col_ad',
+            iteration: 0,
+            sizes: [
+                [728, 90],
+                [970, 250],
+                [1000, 220] 
+            ],
+            type: 'desktop',
+            insertion_enabled: true,
+            insertion_selector: '.main-col p'
+        }
+    ]
+};
 ```
 
 ---
