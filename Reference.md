@@ -120,7 +120,7 @@ var config = {
                 [1000, 220] 
             ],
             type: 'desktop',
-            insertion_enabled: false'
+            insertion_enabled: false
         },
         {
             slot: 'div-gpt-ad-123456789-2',
@@ -131,7 +131,7 @@ var config = {
                 [1000, 220] 
             ],
             type: 'desktop',
-            insertion_enabled: false'
+            insertion_enabled: false
         }
     ]
 };
