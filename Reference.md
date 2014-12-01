@@ -13,7 +13,6 @@ A config object is required to initialize the Ad Manager.
 | -------------------- | ------- |
 | `account`            | integer |
 | `inventory`          | array   |
-| `insertion_selector` | string  |
 | `type`*              | string  |
 
 __* Optional__
