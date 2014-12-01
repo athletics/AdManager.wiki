@@ -7,7 +7,7 @@
 
 ### Config Object
 
-A config object is a required to initialize the Ad Manager.
+A config object is required to initialize the Ad Manager.
 
 | Property Name        | Type    |
 | -------------------- | ------- |
