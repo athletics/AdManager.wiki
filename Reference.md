@@ -36,6 +36,17 @@ var config = {
 };
 window.AdManager(config);
 ```
+
+---
+
+#### account
+
+**Type:** Integer
+
+**Default:** `none; must be specified`
+
+**Description:** Your network code. You can find your network code in the "Admin" tab of DFP.
+
 ---
 
 #### client_type
@@ -48,15 +59,6 @@ window.AdManager(config);
 
 For example, if a desktop device is detected, this value should be set to `client_type: 'desktop'` and items in the inventory array that match (`type: 'desktop'`) will be displayed.
 
----
-
-#### account
-
-**Type:** Integer
-
-**Default:** `none; must be specified`
-
-**Description:** Your network code. You can find your network code in the "Admin" tab of DFP.
 ---
 
 #### inventory
