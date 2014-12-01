@@ -1,7 +1,7 @@
 ## Contents
-* [config](#config)
-* [inventory](#inventory)
-* [events](#events)
+* [Config](#config)
+* [Inventory](#inventory)
+* [Events](#events)
 
 ---
 
