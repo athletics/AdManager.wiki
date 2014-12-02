@@ -1,16 +1,16 @@
 ### Events
 
-Events are handled through jQuery events under the namespace `GPT`.
+Custom jQuery events handled under the namespace `GPT`.
 
-| Event Type           | Parameters           |
-| -------------------- | -------------------- |
-| `GPT:initPageAds`    |                      |
-| `GPT:libraryLoaded`  |                      |
-| `GPT:adUnitRendered` | `name, size`         |
-| `GPT:slotsDefined`   |                      |
-| `GPT:scroll`         |                      |
-| `GPT:resize`         |                      |
-| `GPT:updateUI`       |                      |
+| Event Type           | Parameters      | Trigger Source  |
+| -------------------- | --------------- | --------------- |
+| `GPT:initPageAds`    |                 | internal        |
+| `GPT:libraryLoaded`  |                 | internal        | 
+| `GPT:adUnitRendered` | `name, size`    | internal        |
+| `GPT:slotsDefined`   |                 | internal        |
+| `GPT:scroll`         |                 | external        |
+| `GPT:resize`         |                 | external        |
+| `GPT:updateUI`       |                 | external        |
 
 Example:
 ```javascript
