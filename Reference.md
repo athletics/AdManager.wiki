@@ -47,7 +47,7 @@ window.AdManager(config);
 
   **Description:** Your network code. You can find your network code in the "Admin" tab of DFP.
 
-  ---
+---
 
 * #### client_type
 
