@@ -18,7 +18,7 @@ $(document).on('GPT:slotsDefined', function() {
    _display_page_ads();
 });
 
-$.event.trigger( 'GPT:slotsDefined' );
+$.event.trigger('GPT:slotsDefined');
 ```
 
 ***
