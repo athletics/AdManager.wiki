@@ -59,7 +59,7 @@ window.AdManager(config);
 
   For example, if a desktop device is detected, this value should be set to `client_type: 'desktop'` and items in the inventory array that match (`type: 'desktop'`) will be displayed.
 
-***
+  ---
 
 * #### inventory
 
