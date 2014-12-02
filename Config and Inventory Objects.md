@@ -1,4 +1,4 @@
-## Contents
+#### Contents
 * [Config Object](#config-object)
 * [Inventory Object](#inventory-object)
 * [Events](#events)
