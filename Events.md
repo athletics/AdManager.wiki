@@ -61,6 +61,6 @@ $.event.trigger( 'GPT:slotsDefined' );
 
 * #### GPT:updateUI
 
-  This is a white-label event not triggered by the Ad Manager. Trigger this from an external handler to update the ads.
+  This is a white-label event not triggered by the Ad Manager. Trigger this from any external handler.
 
 ***
