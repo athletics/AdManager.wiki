@@ -25,25 +25,37 @@ $.event.trigger( 'GPT:slotsDefined' );
 
 * #### GPT:initPageAds
 
-  Triggered once when ads are initialized.
+  This is triggered once when ads are initialized.
 
   ---
 
 * #### GPT:libraryLoaded
 
-  Triggered once when the GPT library is loaded.
+  This is triggered once when the GPT library is loaded.
 
   ---
 
 * #### GPT:adUnitRendered
 
-  Triggered each time an ad is rendered.
+  This is triggered each time an ad is rendered. Bind to this event to receive notification of a particular ad that has rendered.
 
+  | Option Property | Type   | Description             |
+  | --------------- | ------ | ----------------------- |
+  | name            | String | The name of the ad unit |
+  | size            | String | The size of the ad unit |
+
+  Example:
+  ```javascript
+  $(document).on('GPT:adUnitRendered', function (options) {
+     console.log(options.name);
+     console.log(options.size);
+  });
+  ```
   ---
 
 * #### GPT:slotsDefined
 
-  Triggered when slots are successfully defined, but before ads are rendered.
+  This is triggered when slots are successfully defined, but before ads are rendered.
   
   ---
 
