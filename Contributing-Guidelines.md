@@ -13,7 +13,7 @@
 
 ## IAB Guidelines
 
-* [IAB Guidelines, Standards & Best Practices](http://www.iab.net/guidelines)
+* [IAB Ad Standards and Creative Guidelines](http://www.iab.net/guidelines/508676/508767)
 
 ***
 
