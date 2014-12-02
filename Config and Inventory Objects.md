@@ -192,15 +192,3 @@ var config = {
   ```
 
 ***
-
-### Events
-
-| Event                | Arguments            |
-| -------------------- | -------------------- |
-| `GPT:initPageAds`    |                      |
-| `GPT:libraryLoaded`  |                      |
-| `GPT:adUnitRendered` | `name, size`         |
-| `GPT:slotsDefined`   |                      |
-| `GPT:scroll`         |                      |
-| `GPT:resize`         |                      |
-| `GPT:updateUI`       |                      |
