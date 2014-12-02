@@ -46,9 +46,9 @@ $.event.trigger('GPT:slotsDefined');
 
   Example:
   ```javascript
-  $(document).on('GPT:adUnitRendered', function (options) {
-     console.log(options.name);
-     console.log(options.size);
+  $(document).on('GPT:adUnitRendered', function (name, size) {
+     console.log(name);
+     console.log(size);
   });
   ```
   ---
