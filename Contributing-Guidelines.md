@@ -12,7 +12,7 @@
 * Use underscore separator for variable and function names.
 
 #### General JavaScript Conventions
-* [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
+* [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html) (Douglas Crockford)
 
 ***
 
