@@ -8,8 +8,8 @@
 ## Code Conventions
 
 #### Project-specific Conventions
-* Prefix all private modules variables and methods with an underscore.
-* Use underscore separator for variable and function names.
+* Use an underscore as a prefix for all private module variables and methods.
+* Use an underscore as separator for variable and function names.
 
 #### General JavaScript Conventions
 * [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html) (Douglas Crockford)
