@@ -83,19 +83,6 @@ Example:
    type: 'desktop'
 }
 ```
----
-
-#### type
-
-**Type:** String
-
-**Default:** `"desktop"`
-
-**Description:** This determines if the ad will appear on desktop or mobile devices. By default, ads will appear on desktop devices only. The device type is natively detected by AdManager using...
-
-Possible values:
-* `"desktop"`
-* `"mobile"`
 
 ***
 
@@ -146,6 +133,21 @@ var config = {
     ]
 };
 ```
+
+---
+
+#### type
+
+**Type:** String
+
+**Default:** `none; must be specified`
+
+**Description:** This determines if the ad will appear on desktop or mobile devices. By default, ads will appear on desktop devices only. The device type is natively detected by AdManager using...
+
+Possible values:
+* `"desktop"`
+* `"mobile"`
+
 ---
 
 #### insertion_enabled
@@ -189,7 +191,7 @@ var config = {
 };
 ```
 
----
+***
 
 ### Events
 
