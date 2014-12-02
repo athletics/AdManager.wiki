@@ -2,7 +2,7 @@
 
 Events are handled through jQuery events under the namespace `GPT`.
 
-| Event                | Arguments            |
+| Event Type           | Parameters           |
 | -------------------- | -------------------- |
 | `GPT:initPageAds`    |                      |
 | `GPT:libraryLoaded`  |                      |
@@ -39,7 +39,7 @@ $.event.trigger( 'GPT:slotsDefined' );
 
   This is triggered each time an ad is rendered. Bind to this event to receive notification of a particular ad that has rendered.
 
-  | Option Property | Type   | Description             |
+  | Parameter       | Type   | Description             |
   | --------------- | ------ | ----------------------- |
   | name            | String | The name of the ad unit |
   | size            | String | The size of the ad unit |
