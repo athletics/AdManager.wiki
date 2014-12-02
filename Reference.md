@@ -84,7 +84,7 @@ window.AdManager(config);
   }
   ```
 
-  ***
+***
 
 ### Inventory Object
 
