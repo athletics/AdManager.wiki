@@ -1,5 +1,7 @@
-1. Compile and/or minify the module or use one of the versions already in /dist.
-2. Load and initialize the module and pass the appropriate configuration parameters.
+#### Standard
+
+1. Compile *admanager.js* or use one of the pre-compiled versions already in [/dist](../../tree/master/dist).
+2. Load and initialize the module and pass the appropriate configuration parameters. Be sure to include jQuery.
 
     ```javascript
     <!doctype html>
@@ -11,7 +13,7 @@
         <script src="js/admanager.js"></script>
     </head>
     <body>
-        <div class="app_ad_unit" data-id="data_attribute_id">
+        <div class="app_ad_unit" data-id="My_ID">
         <script>
         var config = {
             account: 2322946,
@@ -19,7 +21,7 @@
             inventory: [
                 {
                     slot: 'Unit_Name_in_DFP',
-                    id: 'data_attribute_id',
+                    id: 'My_ID',
                     iteration: 0,
                     sizes: [
                         [728, 90],
@@ -37,9 +39,12 @@
     </html>
     ```
 
-3. The example above assumes a predetermined container with the data-attribute `data_attribute_id` that matches an inventory item. Note that Ad Manager can also dynamically inject ads using the "insertion" feature. To do this, simply pass the additional options below.
 
-   Note that in addition to the `insertion_context`, an insertion class `app_ad_insert_after` must also be added to a DOM node within to indicate where the ad should be inserted after.
+#### Dynamic Insertion
+
+The example above uses a predefined container with the data-id `My_ID` (matching the inventory item). Ad Manager can also insert ads in non-predefined positions using the "insertion" feature. To do this, simply set the additional options `dynamic: true` and `insertion_context`.
+
+Note that in addition to the `insertion_context`, an insertion class `app_ad_insert_after` must also be added to a DOM node in the context to indicate specifically where the ad should be inserted.
 
     ```javascript
     <body>
