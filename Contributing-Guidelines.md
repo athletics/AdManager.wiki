@@ -2,6 +2,8 @@
 * [Code Conventions](#code-conventions)
 * [IAB Guidelines](#iab-guidelines)
 * [GPT Examples](#gpt-examples)
+* [Bower](#bower)
+* [Grunt](#grunt)
 
 ***
 
@@ -25,3 +27,16 @@
 ## GPT Examples
 
 * [Google Publisher Tag samples](https://support.google.com/dfp_premium/answer/1638622?hl=en)
+
+***
+
+## Bower
+
+***
+
+## Grunt
+
+This project comes with a [Grunt config](../../blob/master/gruntfile.js) for concatenation and minification.
+* Recommended plugins:
+  * *grunt-contrib-uglify*
+  * *grunt-contrib-watch*
