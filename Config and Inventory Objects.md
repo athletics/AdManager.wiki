@@ -13,6 +13,7 @@ A config object is required to initialize the Ad Manager.
 | `account`            | integer |
 | `client_type`        | string  |
 | `inventory`          | array   |
+| `context_selector`   | string  |
 
 Example:
 ```javascript
@@ -82,6 +83,16 @@ window.AdManager(config);
      type: 'desktop'
   }
   ```
+
+  ---
+
+* #### context_selector
+
+  **Type:** String
+
+  **Default:** `body`
+
+  **Description:** The is used as a jQuery selector that specifies the DOM context where ads are to be inserted. In standard cases this will be static since there will only be one page. In infinite scroll applications, this will need to be dynamic and determined each time the user loads a new page.
 
 ***
 
