@@ -8,12 +8,12 @@
 
 A config object is required to initialize the Ad Manager.
 
-| Property Name        | Type    |
-| -------------------- | ------- |
-| `account`            | integer |
-| `client_type`        | string  |
-| `inventory`          | array   |
-| `context_selector`   | string  |
+| Property Name        | Type    |           |
+| -------------------- | ------- | --------  |
+| `account`            | Integer |           |
+| `client_type`        | String  |           |
+| `inventory`          | Array   |           |
+| `context_selector`   | String  | Optional  |
 
 Example:
 ```javascript
@@ -100,17 +100,14 @@ window.AdManager(config);
 
 The inventory array is a collection of objects that represent different ad positions.
 
-| Property Name        | Type    |
-| -------------------- | ------- |
-| `slot`               | String  |
-| `id`                 | String  |
-| `iteration`*         | Integer |
-| `sizes`              | Array   |
-| `dynamic`            | Boolean |
-| `insertion_enabled`  | Boolean |
-| `insertion_selector` | String  |
-
-__* Optional__
+| Property Name        | Type    |                                     |
+| -------------------- | ------- | ----------------------------------- |
+| `slot`               | String  |                                     |
+| `id`                 | String  |                                     |
+| `iteration`          | Integer | Optional                            |                  
+| `sizes`              | Array   |                                     |
+| `dynamic`            | Boolean |                                     |
+| `insertion_selector` | String  | Optional (required if dynamic:true) |
 
 Example:
 ```javascript
@@ -126,8 +123,7 @@ var config = {
                 [970, 250],
                 [1000, 220] 
             ],
-            type: 'desktop',
-            insertion_enabled: false
+            type: 'desktop'
         },
         {
             slot: 'div-gpt-ad-123456789-2',
@@ -137,8 +133,7 @@ var config = {
                 [970, 250],
                 [1000, 220] 
             ],
-            type: 'desktop',
-            insertion_enabled: false
+            type: 'desktop'
         }
     ]
 };
