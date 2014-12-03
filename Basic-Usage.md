@@ -30,7 +30,7 @@
                 }
             ]
         };
-        window.AdManager(config);
+        window.admanager.bootstrap.init(config);
         </script>
     </body>
     </html>
@@ -56,7 +56,7 @@
                 }
             ]
         };
-        window.AdManager(config);
+        window.admanager.bootstrap.init(config);
         </script>
     </body>
     </html>
