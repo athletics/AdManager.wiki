@@ -39,11 +39,13 @@
 
 3. The example above assumes a predetermined container with the data-attribute `data_attribute_id` that matches an inventory item. Note that Ad Manager can also dynamically inject ads using the "insertion" feature. To do this, simply pass the additional options below.
 
+   Note that in addition to the `insertion_context`, an insertion class `app_ad_insert_after` must also be added to a DOM node within to indicate where the ad should be inserted after.
+
     ```javascript
     <body>
         <div class="box">
             <p>Paragraph 1</p>
-            <p>Paragraph 2</p>
+            <p class="app_ad_insert_after">Paragraph 2</p>
             <p>Paragraph 3</p>
         </div>
         <script>
@@ -53,7 +55,7 @@
                 {
                     ...
                     dynamic: true,
-                    insertion_selector: '.box'
+                    insertion_context: '.box'
                 }
             ]
         };
