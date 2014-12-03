@@ -70,7 +70,7 @@ Note that in addition to the `local_context`, an insertion class `app_ad_insert_
     </html>
     ```
 
-If a more specific context is needed (the default context is `<body>`), the property `context_selector` can be added to the config. This is needed when keeping multiple contexts or segments separate in infinite scroll applications.
+If a more specific outer/main context is needed (the default context is `<body>`), the property `context` can be added to the config. This is needed when keeping multiple contexts or segments separate in infinite scroll applications.
 
     ```javascript
     <body>
@@ -84,7 +84,7 @@ If a more specific context is needed (the default context is `<body>`), the prop
         <script>
         var config = {
             ...
-            context_selector: '.segment'
+            context: '.segment'
         };
         window.admanager.bootstrap.init(config);
         </script>
