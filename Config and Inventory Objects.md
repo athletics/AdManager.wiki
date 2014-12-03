@@ -30,7 +30,8 @@ var config = {
                 [970, 250],
                 [1000, 220] 
             ],
-            type: 'desktop'
+            type: 'desktop',
+            dynamic: false
         }
     ]
 };
@@ -80,7 +81,8 @@ window.AdManager(config);
          [970, 250],
          [1000, 220] 
      ],
-     type: 'desktop'
+     type: 'desktop',
+     dynamic: false
   }
   ```
 
@@ -123,7 +125,8 @@ var config = {
                 [970, 250],
                 [1000, 220] 
             ],
-            type: 'desktop'
+            type: 'desktop',
+            dynamic: false
         },
         {
             slot: 'div-gpt-ad-123456789-2',
@@ -133,7 +136,8 @@ var config = {
                 [970, 250],
                 [1000, 220] 
             ],
-            type: 'desktop'
+            type: 'desktop',
+            dynamic: false
         }
     ]
 };
