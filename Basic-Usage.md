@@ -70,7 +70,7 @@ Note that in addition to the `insertion_context`, an insertion class `app_ad_ins
     </html>
     ```
 
-4. If a more specific context is needed (the default context is `<body>`), the property `context_selector` can be added to the config. This is needed when keeping multiple contexts or segments separate in infinite scroll applications.
+If a more specific context is needed (the default context is `<body>`), the property `context_selector` can be added to the config. This is needed when keeping multiple contexts or segments separate in infinite scroll applications.
 
     ```javascript
     <body>
