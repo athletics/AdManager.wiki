@@ -64,3 +64,25 @@
     </body>
     </html>
     ```
+
+4. If a more specific context is needed (the default context is `<body>`), the property `context_selector` can be added to the config. This is needed when keeping multiple contexts or segments separate in infinite scroll applications.
+
+    ```javascript
+    <body>
+        <div class="segment">
+            <div class="box">
+                <p>Paragraph 1</p>
+                <p class="app_ad_insert_after">Paragraph 2</p>
+                <p>Paragraph 3</p>
+            </div>
+        </div>
+        <script>
+        var config = {
+            ...
+            context_selector: '.segment'
+        };
+        window.admanager.bootstrap.init(config);
+        </script>
+    </body>
+    </html>
+    ```
