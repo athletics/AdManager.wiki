@@ -8,12 +8,12 @@
 
 A config object is required to initialize the Ad Manager.
 
-| Property Name        | Type    |           |
-| -------------------- | ------- | --------  |
-| `account`            | Integer |           |
-| `client_type`        | String  |           |
-| `inventory`          | Array   |           |
-| `context_selector`   | String  | Optional  |
+| Property Name      | Type    |           |
+| ------------------ | ------- | --------  |
+| `account`          | Integer |           |
+| `client_type`      | String  |           |
+| `inventory`        | Array   |           |
+| `context`          | String  | Optional  |
 
 Example:
 ```javascript
@@ -86,7 +86,7 @@ window.AdManager(config);
 
   ---
 
-* #### context_selector
+* #### context
 
   **Type:** String
 
@@ -100,14 +100,14 @@ window.AdManager(config);
 
 The inventory array is a collection of objects that represent different ad positions.
 
-| Property Name        | Type    |                                     |
-| -------------------- | ------- | ----------------------------------- |
-| `slot`               | String  |                                     |
-| `id`                 | String  |                                     |
-| `iteration`          | Integer | Optional                            |                  
-| `sizes`              | Array   |                                     |
-| `dynamic`            | Boolean |                                     |
-| `insertion_selector` | String  | Optional (required if dynamic:true) |
+| Property Name      | Type    |                                     |
+| ------------------ | ------- | ----------------------------------- |
+| `slot`             | String  |                                     |
+| `id`               | String  |                                     |
+| `iteration`        | Integer | Optional                            |                  
+| `sizes`            | Array   |                                     |
+| `dynamic`          | Boolean |                                     |
+| `local_context`    | String  | Optional (required if dynamic:true) |
 
 Example:
 ```javascript
@@ -155,7 +155,7 @@ var config = {
 
   ---
 
-* #### insertion_enabled
+* #### dynamic
 
   **Type:** Boolean
 
@@ -165,7 +165,7 @@ var config = {
 
   ---
 
-* #### insertion_selector
+* #### local_context
 
   **Type:** String
 
@@ -189,8 +189,8 @@ var config = {
                   [1000, 220] 
               ],
               type: 'desktop',
-              insertion_enabled: true,
-              insertion_selector: '.main-col p'
+              dynamic: true,
+              local_context: '.main-col'
           }
       ]
   };
