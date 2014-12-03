@@ -42,9 +42,9 @@
 
 #### Dynamic Insertion
 
-The example above uses a predefined container with the data-id `My_ID` (matching the inventory item). Ad Manager can also insert ads in non-predefined positions using the "insertion" feature. To do this, simply set the additional options `dynamic: true` and `insertion_context`.
+The example above uses a predefined container with the data-id `My_ID` (matching the inventory item). Ad Manager can also insert ads in non-predefined positions using the "insertion" feature. To do this, simply set the additional options `dynamic: true` and `local_context`.
 
-Note that in addition to the `insertion_context`, an insertion class `app_ad_insert_after` must also be added to a DOM node in the context to indicate specifically where the ad should be inserted.
+Note that in addition to the `local_context`, an insertion class `app_ad_insert_after` must also be added to a DOM node in the context to indicate specifically where the ad should be inserted.
 
     ```javascript
     <body>
@@ -60,7 +60,7 @@ Note that in addition to the `insertion_context`, an insertion class `app_ad_ins
                 {
                     ...
                     dynamic: true,
-                    insertion_context: '.box'
+                    local_context: '.box'
                 }
             ]
         };
