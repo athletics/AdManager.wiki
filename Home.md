@@ -2,7 +2,7 @@ Welcome to the ad-manager wiki!
 
 ## General Notes
 * Requires:
-  * jQuery
+  * jQuery - make sure this is loaded before admanager.js
   * Google Publisher Tag (GPT) library - dynamically loaded by [manager.js](../../blob/master/src/modules/manager.js)
 
 ### JavaScript
