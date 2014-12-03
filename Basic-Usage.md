@@ -40,7 +40,7 @@
     ```
 
 
-#### Dynamic Insertion
+#### Dynamic Insertion (optional)
 
 The example above uses a predefined container with the data-id `My_ID` (matching the inventory item). Ad Manager can also insert ads in non-predefined positions using the "insertion" feature. To do this, simply set the additional options `dynamic: true` and `local_context`.
 
