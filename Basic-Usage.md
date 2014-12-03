@@ -26,7 +26,8 @@
                         [970, 250],
                         [1000, 220] 
                     ],
-                    type: 'desktop'
+                    type: 'desktop',
+                    dynamic: false
                 }
             ]
         };
