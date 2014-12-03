@@ -52,8 +52,8 @@
             inventory: [
                 {
                     ...
-                    insertion_enabled: true,
-                    insertion_selector: '.box p'
+                    dynamic: true,
+                    insertion_selector: '.box'
                 }
             ]
         };
