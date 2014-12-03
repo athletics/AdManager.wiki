@@ -7,7 +7,7 @@
     <head>
         <meta charset="utf-8">
         <title>Ad Manager Example</title>
-        <script src="path_to_jquery/jquery.js"></script>
+        <script src="path_to_lib/jquery.js"></script>
         <script src="js/admanager.js"></script>
     </head>
     <body>
