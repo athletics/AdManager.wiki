@@ -4,7 +4,7 @@ A config object is required to initialize the Ad Manager.
 | ----------------------- | ------- | --------- |
 | `account`               | Integer |           |
 | `client_type`           | String  |           |
-| `page_config_selector`  | String  |           |
+| `page_config_attr`      | String  |           |
 | `inventory`             | Array   |           |
 | `context`               | String  | Optional  |
 | `enabled`               | Boolean |           |
@@ -57,13 +57,13 @@ window.AdManager(config);
 
   ---
 
-* #### page_config_selector
+* #### page_config_attr
 
   **Type:** String
 
   **Default:** `none; optional`
 
-  **Description:** Optional jQuery selector that Ad Manager uses to find the DOM element from which to import additional config parameters (JSON). See [Configuration Notes](../wiki/Configuration-Notes) for more details.
+  **Description:** Optional DOM element data attribute name that Ad Manager uses to import additional config parameters (JSON) from. See [Configuration Notes](../wiki/Configuration-Notes) for more details.
 
   ---
 
