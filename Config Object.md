@@ -1,5 +1,3 @@
-## Config Object
-
 A config object is required to initialize the Ad Manager.
 
 | Property Name      | Type    |           |
