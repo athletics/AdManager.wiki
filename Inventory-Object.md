@@ -1,5 +1,3 @@
-## Inventory Object
-
 The inventory array is a collection of objects that represent different ad positions.
 
 | Property Name      | Type    |                                     |
