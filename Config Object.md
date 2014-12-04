@@ -101,7 +101,7 @@ window.AdManager(config);
 
   **Default:** `'body'; optional`
 
-  **Description:** The is used as a jQuery selector that specifies the DOM context where ads are to be inserted. In standard cases this will be static since there will only be one page. In infinite scroll applications, this will need to be dynamic and determined each time the user loads a new page.
+  **Description:** The is used as a jQuery selector that specifies the DOM context where ads are to be inserted. In standard cases this will be static since there will only be one page. In infinite scroll applications, there may exist multiple pages in a single window and this provides a way to distinguish one page/context from another.
 
   ---
 
