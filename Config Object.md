@@ -1,18 +1,20 @@
 A config object is required to initialize the Ad Manager.
 
-| Property Name      | Type    |           |
-| ------------------ | ------- | --------- |
-| `account`          | Integer |           |
-| `client_type`      | String  |           |
-| `inventory`        | Array   |           |
-| `context`          | String  | Optional  |
-| `enabled`          | Boolean |           |
+| Property Name           | Type    |           |
+| ----------------------- | ------- | --------- |
+| `account`               | Integer |           |
+| `client_type`           | String  |           |
+| `page_config_selector`  | String  |           |
+| `inventory`             | Array   |           |
+| `context`               | String  | Optional  |
+| `enabled`               | Boolean |           |
 
 Example:
 ```javascript
 var config = {
     account: 2322946,
     client_type: 'desktop',
+    page_config_selector: `.ad_page_config`,
     inventory: [
         {
             slot: 'Unit_Name_in_DFP',
@@ -52,6 +54,16 @@ window.AdManager(config);
   **Description:** This declares the client type (desktop, tablet, mobile). The value should be set by an external client-detection script and will be used to compare against each inventory item to see whether the item should be displayed or not for that client.
 
   For example, if a desktop device is detected, this value should be set to `client_type: 'desktop'` and items in the inventory array that match (`type: 'desktop'`) will be displayed. This allows you to include both desktop and mobile inventory items, but only shown the appropriate ones according to what `client_type` is set to at load time.
+
+  ---
+
+* #### page_config_selector
+
+  **Type:** String
+
+  **Default:** `none; optional`
+
+  **Description:** Optional jQuery selector that Ad Manager uses to find the DOM element from which to import additional config parameters (JSON). See [Configuration Notes](../wiki/Configuration-Notes) for more details.
 
   ---
 
