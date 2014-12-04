@@ -28,6 +28,7 @@
            }
        ]
    };
+
    window.AdManager(config);
    </script>
    ```
