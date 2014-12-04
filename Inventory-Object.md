@@ -78,7 +78,7 @@ var config = {
   Example:
   ```javascript
   var config = {
-      account: 2322946,
+      account: 1234567,
       type: 'desktop',
       inventory: [
           {
