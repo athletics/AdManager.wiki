@@ -63,7 +63,9 @@ window.AdManager(config);
 
   **Default:** `'ad-page-config'`
 
-  **Description:** Optional DOM element data attribute name that Ad Manager uses to import additional config parameters (JSON) from. See [Configuration Notes](../wiki/Configuration-Notes) for more details.
+  **Description:** Optional DOM element data attribute name that Ad Manager uses to import additional config parameters (JSON) from. By default, Ad Manager will look for JSON in an attribute named `data-ad-page-config`.
+
+  See [Configuration Notes](../wiki/Configuration-Notes) for more details.
 
   ---
 
