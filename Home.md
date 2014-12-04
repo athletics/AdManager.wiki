@@ -7,7 +7,7 @@
    1. [Config Object](../wiki/Config-Object)
    2. [Inventory Object](../wiki/Inventory-Object)
    3. [Events](../wiki/Events)
-4. Contributing - [Contributing Guidelines](../wiki/Contributing-Guidelines)
+4. [Contributing Guidelines](../wiki/Contributing-Guidelines)
 
 ## General Notes
 1. Required libraries:
