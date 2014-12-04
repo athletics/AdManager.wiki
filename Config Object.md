@@ -12,7 +12,7 @@ A config object is required to initialize the Ad Manager.
 Example:
 ```javascript
 var config = {
-    account: 2322946,
+    account: 1234567,
     client_type: 'desktop',
     page_config_attr: 'ad-page-config',
     inventory: [
