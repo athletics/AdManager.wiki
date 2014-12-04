@@ -8,6 +8,7 @@ A config object is required to initialize the Ad Manager.
 | `inventory`             | Array   |           |
 | `context`               | String  | Optional  |
 | `enabled`               | Boolean |           |
+| `insert_exclusion`      | Array   | Optional  |
 
 Example:
 ```javascript
@@ -79,18 +80,47 @@ window.AdManager(config);
 
   Example:
   ```javascript
-  {
-     slot: 'Unit_Name_in_DFP',
-     id: 'data_attribute_id',
-     iteration: 0,
-     sizes: [
-         [728, 90],
-         [970, 250],
-         [1000, 220] 
-     ],
-     type: 'desktop',
-     dynamic: false
-  }
+  var config = {
+      ...
+      inventory: [
+          {
+              slot: 'Unit_Name_1',
+              id: 'ad_id_1',
+              iteration: 0,
+              sizes: [
+                  [728, 90],
+                  [970, 250],
+                  [1000, 220] 
+              ],
+              type: 'desktop',
+              dynamic: false
+          },
+          {
+              slot: 'Unit_Name_2',
+              id: 'ad_id_2',
+              iteration: 0,
+              sizes: [
+                  [728, 90],
+                  [970, 250],
+                  [1000, 220] 
+              ],
+              type: 'desktop',
+              dynamic: false
+          },
+          {
+              slot: 'Unit_Name_3',
+              id: 'ad_id_3',
+              iteration: 0,
+              sizes: [
+                  [728, 90],
+                  [970, 250],
+                  [1000, 220] 
+              ],
+              type: 'desktop',
+              dynamic: false
+          }
+      ]
+  };
   ```
 
   ---
@@ -113,3 +143,38 @@ window.AdManager(config);
 
   **Description:** This provides a way to disable the Ad Manager.
 
+  ---
+
+* #### insert_exclusion
+  
+  **Type:** Array
+
+  **Default:** `(see below); optional`
+
+  **Description:** When using the dynamic insertion feature, this allows customization of what body elements to exclude when looking for valid insertion points.
+
+  If not provided, the default array contains:
+  * 'img'
+  * 'iframe'
+  * 'video'
+  * 'audio'
+  * '.video'
+  * '.audio'
+  * '.app_ad_unit'
+
+  Example:
+  ```javascript
+  var config = {
+      ...
+      insert_exclusion: [
+          'img',
+          'iframe',
+          'video',
+          'audio',
+          '.video',
+          '.audio',
+          '.app_ad_unit'
+      ]
+  };
+  ```
+ 
