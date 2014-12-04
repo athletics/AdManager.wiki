@@ -1,5 +1,3 @@
-### Events
-
 Custom jQuery events handled under the namespace `GPT`.
 
 | Event Type           | Parameters      | Trigger Source  |
