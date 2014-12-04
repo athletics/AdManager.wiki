@@ -3,8 +3,9 @@
 1. See the [Basic Usage](../wiki/Basic-Usage) examples.
 2. See the [General Notes](#general-notes) below.
 3. For more details, see these reference pages:
-   1. [Config and Inventory Objects](../wiki/Config-and-Inventory-Objects)
-   2. [Events](../wiki/Events)
+   1. [Config Object](../wiki/Config-Object)
+   2. [Inventory Object](../wiki/Inventory-Object)
+   3. [Events](../wiki/Events)
 4. Contributing - [Contributing Guidelines](../wiki/Contributing-Guidelines)
 
 ## General Notes
