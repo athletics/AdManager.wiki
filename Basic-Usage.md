@@ -16,7 +16,7 @@
         <div class="app_ad_unit" data-id="My_ID">
         <script>
         var config = {
-            account: 2322946,
+            account: 1234567,
             type: 'desktop',
             inventory: [
                 {
