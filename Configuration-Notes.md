@@ -6,13 +6,12 @@
 
    Example:
    ```javascript
-   <div data-ad-page-config="{enabled:true;}"></div>
-
+   <div data-ad-page-config='{"enabled":true}'></div>
    <script>
    var config = {
        account: 2322946,
        client_type: 'desktop',
-       page_config_attr: `ad-page-config`,
+       page_config_attr: 'ad-page-config',
        inventory: [
            {
                slot: 'Unit_Name_in_DFP',
@@ -28,7 +27,6 @@
            }
        ]
    };
-
    window.AdManager(config);
    </script>
    ```
