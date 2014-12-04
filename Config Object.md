@@ -1,11 +1,12 @@
 A config object is required to initialize the Ad Manager.
 
 | Property Name      | Type    |           |
-| ------------------ | ------- | --------  |
+| ------------------ | ------- | --------- |
 | `account`          | Integer |           |
 | `client_type`      | String  |           |
 | `inventory`        | Array   |           |
 | `context`          | String  | Optional  |
+| `enabled`          | Boolean |           |
 
 Example:
 ```javascript
@@ -87,4 +88,14 @@ window.AdManager(config);
   **Default:** `'body'; optional`
 
   **Description:** The is used as a jQuery selector that specifies the DOM context where ads are to be inserted. In standard cases this will be static since there will only be one page. In infinite scroll applications, this will need to be dynamic and determined each time the user loads a new page.
+
+  ---
+
+* #### enabled
+  
+  **Type:** Boolean
+
+  **Default:** `true; optional`
+
+  **Description:** This provides a way to disable the Ad Manager.
 
