@@ -14,7 +14,7 @@ Example:
 var config = {
     account: 2322946,
     client_type: 'desktop',
-    page_config_selector: `.ad_page_config`,
+    page_config_attr: `ad-page-config`,
     inventory: [
         {
             slot: 'Unit_Name_in_DFP',
