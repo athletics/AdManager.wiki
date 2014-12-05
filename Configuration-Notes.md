@@ -1,4 +1,4 @@
-## Initial Config and Augmentation
+## Initial Config, Config Augmentation
 
 1. An initial config is passed into the Ad Manager at load time via `window.admanager.bootstrap.init(config)` (see [Basic Usage](../wiki/Basic-Usage) example). 
 
