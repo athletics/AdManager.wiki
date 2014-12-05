@@ -13,11 +13,11 @@
         <script src="js/admanager.js"></script>
     </head>
     <body>
-        <div class="app_ad_unit" data-id="My_ID">
+        <div class="app_ad_unit" data-id="My_ID" data-client-type="desktop">
         <script>
         var config = {
             account: 1234567,
-            type: 'desktop',
+            client_type: 'desktop', // Set this dynamically
             inventory: [
                 {
                     slot: 'Unit_Name_in_DFP',
