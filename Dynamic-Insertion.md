@@ -59,40 +59,14 @@ This feature allows Ad Manager to dynamically insert a variable number of new ad
    ```
 2. Set the additional options `dynamic: true` and `local_context` in the Ad Manager config.
 
-3. In addition to the `local_context`, an insertion class `app_ad_insert_after` must also be added to a DOM node in the context to indicate specifically where the second ad should be inserted.
-
-   ```javascript
-   <body>
-       <div class="article-body">
-           <p>Paragraph 1</p>
-           <p class="app_ad_insert_after">Paragraph 2</p>
-           <p>Paragraph 3</p>
-       </div>
-       <script>
-       var config = {
-           ...
-           inventory: [
-               {
-                   ...
-                   dynamic: true,
-                   local_context: '.article-body'
-               }
-           ]
-       };
-       window.admanager.bootstrap.init(config);
-       </script>
-   </body>
-   </html>
-   ```
-
-4. If a more specific outer/main context is needed (the default context is `<body>`), the property `context` can be added to the config. This is needed when keeping multiple contexts or articles separate, such as in infinite scroll applications. In the example below, it is `.article`.
+3. If a more specific outer/main context is needed (the default context is `<body>`), the property `context` can be added to the config. This is needed when keeping multiple contexts or articles separate, such as in infinite scroll applications. In the example below, it is `.article`.
 
    ```javascript
    <body>
        <div class="article">
            <div class="article-body">
                <p>Paragraph 1</p>
-               <p class="app_ad_insert_after">Paragraph 2</p>
+               <p>Paragraph 2</p>
                <p>Paragraph 3</p>
            </div>
        </div>
