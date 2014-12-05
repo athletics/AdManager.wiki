@@ -8,7 +8,7 @@
 
    Example:
    ```javascript
-   <div data-ad-page-config='{"enabled":true}'></div>
+   <div data-ad-page-config='{"enabled":true,"targeting":[]}'></div>
    <script>
    var config = {
        account: 1234567,
