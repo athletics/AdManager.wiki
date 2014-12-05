@@ -9,6 +9,7 @@ A config object is required to initialize the Ad Manager.
 | `context`               | String  | Optional  |
 | `enabled`               | Boolean |           |
 | `insert_exclusion`      | Array   | Optional  |
+| `targeting`             | Array   |           |
 
 Example:
 ```javascript
