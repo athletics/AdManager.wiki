@@ -1,6 +1,6 @@
 ## Start Here
 
-1. See the [Basic Usage](../wiki/Basic-Usage) example.
+1. See the [Basic Usage](../wiki/Basic-Usage) example. And optionally, [Dynamic Insertion](../wiki/Dynamic-Insertion).
 2. Read [General Notes](#general-notes) below.
 3. Read [Configuration Notes](../wiki/Configuration-Notes)
 3. Reference pages:
