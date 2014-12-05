@@ -39,3 +39,6 @@
     </html>
     ```
 
+## Dynamic Insertion (optional)
+
+See [Dynamic Insertion](../wiki/Dynamic-Insertion).
