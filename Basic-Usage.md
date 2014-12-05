@@ -1,4 +1,4 @@
-#### Standard
+## Standard
 
 1. Compile *admanager.js* or use one of the pre-compiled versions already in [/dist](../tree/master/dist).
 2. Load and initialize the module and pass the appropriate configuration parameters. Be sure to include jQuery.
