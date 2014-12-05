@@ -1,6 +1,6 @@
 ## Start Here
 
-1. See the [Basic Usage](../wiki/Basic-Usage) examples.
+1. See the [Basic Usage](../wiki/Basic-Usage) example.
 2. See the [General Notes](#general-notes) below.
 3. [Configuration Notes](../wiki/Configuration-Notes)
 3. Reference pages:
