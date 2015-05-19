@@ -17,23 +17,23 @@
         <script>
         var config = {
             account: 1234567,
-            client_type: 'desktop', // Set this dynamically
+            clientType: 'desktop', // Set this dynamically
             inventory: [
                 {
                     slot: 'Unit_Name_in_DFP',
                     id: 'My_ID',
                     iteration: 0,
                     sizes: [
-                        [728, 90],
-                        [970, 250],
-                        [1000, 220] 
+                        [ 728, 90 ],
+                        [ 970, 250 ],
+                        [ 1000, 220 ] 
                     ],
                     type: 'desktop',
                     dynamic: false
                 }
             ]
         };
-        window.admanager.bootstrap.init(config);
+        AdManager( config );
         </script>
     </body>
     </html>
