@@ -16,5 +16,5 @@
 
 2. Ad Manager modules are written in the JavaScript Module Pattern under the global namespace `admanager` (`window.admanager`).
 
-3. A console logger can be enabled globally in [util.js](../blob/master/src/modules/util.js) by setting `_debug_enable = true`. This provides a local `debug()` method in each JS module for convenience.
+3. A console logger can be enabled globally in [util.js](../blob/master/src/modules/util.js) by setting `debugEnabled = true`. This provides a local `debug()` method in each JS module for convenience.
 
