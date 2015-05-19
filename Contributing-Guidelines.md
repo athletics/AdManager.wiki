@@ -9,12 +9,8 @@
 
 ## Code Conventions
 
-#### Project-specific Conventions
-* Use an underscore as a prefix for all private module variables and methods.
-* Use an underscore as separator for variable and function names.
-
-#### General JavaScript Conventions
-* [Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html) (Douglas Crockford)
+* Ad Manager follows the [WordPress JavaScript Coding Standards](https://make.wordpress.org/core/handbook/coding-standards/javascript/).
+* There is a [`.jscsrc`](https://github.com/athletics/ad-manager/blob/master/.jscsrc) included in the project for automatic linting using [JSCS](http://jscs.info/).
 
 ***
 
