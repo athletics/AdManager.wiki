@@ -4,10 +4,10 @@ The inventory array is a collection of objects that represent different ad posit
 | ------------------ | ------- | ----------------------------------- |
 | `slot`             | String  |                                     |
 | `id`               | String  |                                     |
-| `iteration`        | Integer | Optional                            |                  
+| `iteration`        | Integer | Optional                            |
 | `sizes`            | Array   |                                     |
 | `dynamic`          | Boolean |                                     |
-| `local_context`    | String  | Optional (required if dynamic:true) |
+| `localContext`     | String  | Optional (required if dynamic:true) |
 
 Example:
 ```javascript
@@ -19,9 +19,9 @@ var config = {
             slot: 'div-gpt-ad-123456789-1',
             id: 'leaderboard_ad',
             sizes: [
-                [728, 90],
-                [970, 250],
-                [1000, 220] 
+                [ 728, 90 ],
+                [ 970, 250 ],
+                [ 1000, 220 ]
             ],
             type: 'desktop',
             dynamic: false
@@ -30,9 +30,9 @@ var config = {
             slot: 'div-gpt-ad-123456789-2',
             id: 'footer_ad',
             sizes: [
-                [728, 90],
-                [970, 250],
-                [1000, 220] 
+                [ 728, 90 ],
+                [ 970, 250 ],
+                [ 1000, 220 ]
             ],
             type: 'desktop',
             dynamic: false
@@ -52,8 +52,8 @@ var config = {
   **Description:** This determines if the ad will appear on desktop or mobile devices. By default, ads will appear on desktop devices only. The device type is natively detected by AdManager using...
 
   Possible values:
-  * `"desktop"`
-  * `"mobile"`
+  * `'desktop'`
+  * `'mobile'`
 
   ---
 
@@ -67,7 +67,7 @@ var config = {
 
   ---
 
-* #### local_context
+* #### localContext
 
   **Type:** String
 
@@ -86,13 +86,13 @@ var config = {
               id: 'main_col_ad',
               iteration: 0,
               sizes: [
-                  [728, 90],
-                  [970, 250],
-                  [1000, 220] 
+                  [ 728, 90 ],
+                  [ 970, 250 ],
+                  [ 1000, 220 ]
               ],
               type: 'desktop',
               dynamic: true,
-              local_context: '.main-col'
+              localContext: '.main-col'
           }
       ]
   };
