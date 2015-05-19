@@ -3,7 +3,7 @@ Custom jQuery events handled under the namespace `GPT`.
 | Event Type           | Parameters      | Trigger Source  |
 | -------------------- | --------------- | --------------- |
 | `GPT:initPageAds`    |                 | internal        |
-| `GPT:libraryLoaded`  |                 | internal        | 
+| `GPT:libraryLoaded`  |                 | internal        |
 | `GPT:adUnitRendered` | `name, size`    | internal        |
 | `GPT:slotsDefined`   |                 | internal        |
 | `GPT:scroll`         |                 | external        |
@@ -12,11 +12,11 @@ Custom jQuery events handled under the namespace `GPT`.
 
 Example:
 ```javascript
-$(document).on('GPT:slotsDefined', function() {
-   _display_page_ads();
-});
+$( document ).on( 'GPT:slotsDefined', function () {
+   displayPageAds();
+} );
 
-$.event.trigger('GPT:slotsDefined');
+$.event.trigger( 'GPT:slotsDefined' );
 ```
 
 ***
@@ -44,17 +44,17 @@ $.event.trigger('GPT:slotsDefined');
 
   Example:
   ```javascript
-  $(document).on('GPT:adUnitRendered', function (name, size) {
-     console.log(name);
-     console.log(size);
-  });
+  $( document ).on( 'GPT:adUnitRendered', function ( name, size ) {
+     console.log( name );
+     console.log( size );
+  } );
   ```
   ---
 
 * #### GPT:slotsDefined
 
   This is triggered when slots are successfully defined, but before ads are rendered.
-  
+
   ---
 
 * #### GPT:scroll
@@ -63,8 +63,8 @@ $.event.trigger('GPT:slotsDefined');
 
   ---
 
-* #### GPT:resize 
- 
+* #### GPT:resize
+
   This is a white-label event not triggered by the Ad Manager. Trigger this from a global window resize handler.
 
   ---
