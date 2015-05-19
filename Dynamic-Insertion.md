@@ -18,13 +18,13 @@ This feature allows Ad Manager to dynamically insert a variable number of new ad
                id: 'ad_id_1',
                iteration: 0,
                sizes: [
-                   [300, 250],
-                   [300, 425],
-                   [300, 600]
+                   [ 300, 250 ],
+                   [ 300, 425 ],
+                   [ 300, 600 ]
                ],
                type: 'desktop',
                dynamic: true,
-               local_context: '.article-body'
+               localContext: '.article-body'
            },
            {
                slot: 'Unit_Name_in_DFP_2',
@@ -37,7 +37,7 @@ This feature allows Ad Manager to dynamically insert a variable number of new ad
                ],
                type: 'desktop',
                dynamic: true,
-               local_context: '.article-body'
+               localContext: '.article-body'
            },
            {
                slot: 'Unit_Name_in_DFP_3',
@@ -50,14 +50,14 @@ This feature allows Ad Manager to dynamically insert a variable number of new ad
                ],
                type: 'desktop',
                dynamic: true,
-               local_context: '.article-body'
+               localContext: '.article-body'
            }
        ]
    };
-   window.admanager.bootstrap.init(config);
+   AdManager( config );
    </script>
    ```
-2. Set the additional options `dynamic: true` and `local_context` in the Ad Manager config.
+2. Set the additional options `dynamic: true` and `localContext` in the Ad Manager config.
 
 3. If a more specific outer/main context is needed (the default context is `<body>`), the property `context` can be added to the config. This is needed when keeping multiple contexts or articles separate, such as in infinite scroll applications. In the example below, it is `.article`.
 
@@ -78,12 +78,12 @@ This feature allows Ad Manager to dynamically insert a variable number of new ad
                {
                    ...
                    dynamic: true,
-                   local_context: '.article-body'
+                   localContext: '.article-body'
                    }
                ]
            };
        };
-       window.admanager.bootstrap.init(config);
+       AdManager( config );
        </script>
    </body>
    </html>
