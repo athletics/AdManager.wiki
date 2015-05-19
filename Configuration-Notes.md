@@ -1,8 +1,8 @@
 ## Initial Config, Config Augmentation
 
-1. An initial config is passed into the Ad Manager at load time via `window.admanager.bootstrap.init(config)` (see [Basic Usage](../wiki/Basic-Usage) example). 
+1. An initial config is passed into the Ad Manager at load time via `AdManager( config )` (see [Basic Usage](../wiki/Basic-Usage) example). 
 
-   In addition, It's possible to augment this initial config by importing JSON via a DOM element data attribute. The Ad Manager uses the parameter `page_config_attr` in the initial config to determine where to import from. 
+   In addition, It's possible to augment this initial config by importing JSON via a DOM element data attribute. The Ad Manager uses the parameter `pageConfigAttr` in the initial config to determine where to import from. 
 
    For ex., in an SPA application, if you wish to load ads only on initial load and suppress further ad loading on subsequent page loads, it's possible to pass config JSON via DOM element that disables the Ad Manager.
 
@@ -12,8 +12,8 @@
    <script>
    var config = {
        account: 1234567,
-       client_type: 'desktop',
-       page_config_attr: 'ad-page-config',
+       clientType: 'desktop',
+       pageConfigAttr: 'ad-page-config',
        inventory: [
            {
                slot: 'Unit_Name_in_DFP',
@@ -29,6 +29,6 @@
            }
        ]
    };
-   window.AdManager(config);
+   AdManager( config );
    </script>
    ```
