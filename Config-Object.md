@@ -3,36 +3,36 @@ A config object is required to initialize the Ad Manager.
 | Property Name           | Type    |           |
 | ----------------------- | ------- | --------- |
 | `account`               | Integer |           |
-| `client_type`           | String  |           |
-| `page_config_attr`      | String  | Optional  |
+| `clientType`            | String  |           |
+| `pageConfigAttr`        | String  | Optional  |
 | `inventory`             | Array   |           |
 | `context`               | String  | Optional  |
 | `enabled`               | Boolean |           |
-| `insert_exclusion`      | Array   | Optional  |
+| `insertExclusion`       | Array   | Optional  |
 | `targeting`             | Array   |           |
 
 Example:
 ```javascript
 var config = {
     account: 1234567,
-    client_type: 'desktop',
-    page_config_attr: 'ad-page-config',
+    clientType: 'desktop',
+    pageConfigAttr: 'ad-page-config',
     inventory: [
         {
             slot: 'Unit_Name_in_DFP',
             id: 'data_attribute_id',
             iteration: 0,
             sizes: [
-                [728, 90],
-                [970, 250],
-                [1000, 220] 
+                [ 728, 90 ],
+                [ 970, 250 ],
+                [ 1000, 220 ] 
             ],
             type: 'desktop',
             dynamic: false
         }
     ]
 };
-window.AdManager(config);
+AdManager( config );
 ```
 
   ---
@@ -47,7 +47,7 @@ window.AdManager(config);
 
   ---
 
-* #### client_type
+* #### clientType
 
   **Type:** String
 
@@ -59,7 +59,7 @@ window.AdManager(config);
 
   ---
 
-* #### page_config_attr
+* #### pageConfigAttr
 
   **Type:** String
 
@@ -89,9 +89,9 @@ window.AdManager(config);
               id: 'ad_id_1',
               iteration: 0,
               sizes: [
-                  [728, 90],
-                  [970, 250],
-                  [1000, 220] 
+                  [ 728, 90 ],
+                  [ 970, 250 ],
+                  [ 1000, 220 ] 
               ],
               type: 'desktop',
               dynamic: false
@@ -101,9 +101,9 @@ window.AdManager(config);
               id: 'ad_id_2',
               iteration: 0,
               sizes: [
-                  [728, 90],
-                  [970, 250],
-                  [1000, 220] 
+                  [ 728, 90 ],
+                  [ 970, 250 ],
+                  [ 1000, 220 ] 
               ],
               type: 'desktop',
               dynamic: false
@@ -113,9 +113,9 @@ window.AdManager(config);
               id: 'ad_id_3',
               iteration: 0,
               sizes: [
-                  [728, 90],
-                  [970, 250],
-                  [1000, 220] 
+                  [ 728, 90 ],
+                  [ 970, 250 ],
+                  [ 1000, 220 ]
               ],
               type: 'desktop',
               dynamic: false
@@ -146,7 +146,7 @@ window.AdManager(config);
 
   ---
 
-* #### insert_exclusion
+* #### insertExclusion
   
   **Type:** Array
 
@@ -167,7 +167,7 @@ window.AdManager(config);
   ```javascript
   var config = {
       ...
-      insert_exclusion: [
+      insertExclusion: [
           'img',
           'iframe',
           'video',
