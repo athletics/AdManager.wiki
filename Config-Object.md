@@ -55,7 +55,7 @@ AdManager( config );
 
   **Description:** This declares the client type (desktop, tablet, mobile). The value should be set by an external client-detection script and will be used to compare against each inventory item to see whether the item should be displayed or not for that client.
 
-  For example, if a desktop device is detected, this value should be set to `client_type: 'desktop'` and items in the inventory array that match (`type: 'desktop'`) will be displayed. This allows you to include both desktop and mobile inventory items, but only shown the appropriate ones according to what `client_type` is set to at load time.
+  For example, if a desktop device is detected, this value should be set to `clientType: 'desktop'` and items in the inventory array that match (`type: 'desktop'`) will be displayed. This allows you to include both desktop and mobile inventory items, but only shown the appropriate ones according to what `clientType` is set to at load time.
 
   ---
 
