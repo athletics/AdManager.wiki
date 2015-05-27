@@ -22,14 +22,12 @@
                 {
                     slot: 'Unit_Name_in_DFP',
                     id: 'My_ID',
-                    iteration: 0,
                     sizes: [
                         [ 728, 90 ],
                         [ 970, 250 ],
                         [ 1000, 220 ] 
                     ],
-                    type: 'desktop',
-                    dynamic: false
+                    type: 'desktop'
                 }
             ]
         };
