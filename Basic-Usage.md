@@ -1,7 +1,7 @@
 ## Standard
 
-1. Compile *admanager.js* or use one of the pre-compiled versions already in [/dist](../tree/master/dist).
-2. Load and initialize the module and pass the appropriate configuration parameters. Be sure to include jQuery.
+1. Require *AdManager.js* or use one of the pre-compiled versions already in [dist](../tree/master/dist).
+2. Load and initialize the module and pass the appropriate configuration parameters.
 
     ```javascript
     <!doctype html>
@@ -9,11 +9,11 @@
     <head>
         <meta charset="utf-8">
         <title>Ad Manager Example</title>
-        <script src="path_to_lib/jquery.js"></script>
-        <script src="js/admanager.js"></script>
     </head>
     <body>
         <div class="app_ad_unit" data-id="My_ID" data-client-type="desktop">
+        <script src="lib/jquery.js"></script>
+        <script src="js/AdManager.js"></script>
         <script>
         var config = {
             account: 1234567,
